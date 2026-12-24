@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Keeper",
+  "version": "1.0.0",
+  "description": "Keeps the tabs you choose active while you use other tabs, apps or games.",
+  "minimum_chrome_version": "120",
+  "permissions": ["tabs", "scripting", "storage", "alarms", "webNavigation", "debugger", "idle", "power"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Tab Keeper",
+    "default_icon": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png" }
+  },
+  "commands": {
+    "toggle-tab": {
+      "suggested_key": { "default": "Alt+Shift+K" },
+      "description": "Keep the current tab active, or stop"
+    }
+  },
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" }
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tab Keeper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <section class="current">
+      <p id="title" class="title"></p>
+      <p id="status" class="status" role="status"></p>
+      <button id="toggle" class="primary" type="button"></button>
+    </section>
+
+    <section id="warning" class="warning" hidden>
+      <p id="warning-text"></p>
+      <button id="retry" type="button">Turn full strength back on</button>
+    </section>
+
+    <section id="update" class="notice" hidden>
+      <p id="update-text"></p>
+      <button id="update-open" type="button">Get the update</button>
+    </section>
+
+    <section id="coffee-card" class="notice" hidden>
+      <h2>Is Tab Keeper useful to you?</h2>
+      <p>It’s free, and made by one person. A coffee helps keep it going.</p>
+      <div class="row">
+        <button id="coffee-buy" type="button">Buy me a coffee</button>
+        <button id="coffee-later" type="button">Maybe later</button>
+      </div>
+      <button id="coffee-never" class="link" type="button">Don’t remind me again</button>
+    </section>
+
+    <section id="kept-section" hidden>
+      <h2>Tabs being kept active</h2>
+      <ul id="kept"></ul>
+    </section>
+
+    <section>
+      <h2>Settings</h2>
+      <label>
+        <input type="checkbox" data-setting="fullStrength">
+        <span>Full strength
+          <small>Runs at full speed even behind a full-screen game. The browser shows a “started debugging” bar while this is on.</small>
+        </span>
+      </label>
+      <label>
+        <input type="checkbox" data-setting="simulateActivity">
+        <span>Simulate activity
+          <small>Sends the tab a tiny mouse movement every 30 seconds so the site doesn’t mark you idle.</small>
+        </span>
+      </label>
+      <label>
+        <input type="checkbox" data-setting="keepPcAwake">
+        <span>Stop the PC from sleeping
+          <small>Only while a tab is being kept active. The screen can still turn off.</small>
+        </span>
+      </label>
+    </section>
+
+    <footer>
+      <span id="version"></span>
+      <button id="check" class="link" type="button">Check for updates</button>
+      <button id="coffee-link" class="link" type="button">Buy me a coffee</button>
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
