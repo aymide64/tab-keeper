@@ -2,6 +2,8 @@
 
 A Chrome and Edge extension that keeps the tabs you choose active while you use other tabs, apps or games.
 
+https://github.com/user-attachments/assets/de04e45d-86fd-449a-a260-50a0c363429a
+
 ## Install
 
 1. On this repository's **Releases** page, open the latest release and download **Source code (zip)**.
